@@ -1,0 +1,174 @@
+/* Layout & Header */
+.layout {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  height: 60px;
+  background: #f3f3f3;
+  border-bottom: 2px solid #3b6db3;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 25px;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  height: 30px;
+}
+
+.logo-text {
+  font-size: 28px;
+  font-weight: bold;
+  color: #ff2aa3;
+  letter-spacing: 2px;
+}
+
+.avatar {
+  height: 36px;
+  width: 36px;
+  border-radius: 50%;
+}
+
+/* Body */
+.body {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  background: #f7f7f7;
+  border-right: 2px solid #3b6db3;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.sidebar-user img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+}
+
+.sidebar-user span {
+  font-weight: 600;
+  color: #3b6db3;
+}
+
+/* Menu List */
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.menu li {
+  display: flex;
+  align-items: center;
+  gap: 10px;       /* space between icon and text */
+  padding: 10px 20px;
+  border-bottom: 1px solid #e1e1e1;
+  color: #3b6db3;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.menu li:hover {
+  background: #eaf1fb;
+}
+
+.menu li.active {
+  background: #eaf1fb;
+  font-weight: 600;
+}
+
+.menu-icon {
+  width: 20px;
+  height: 20px;
+}
+
+/* Logout Button */
+.logout {
+  margin: 12px;
+  padding: 8px;
+  border: none;
+  background: none;
+  color: red;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Content */
+.content {
+  flex: 1;
+  background: #fafafa;
+  padding: 20px 25px;
+  overflow-y: auto;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #e5e5e5;
+  padding-bottom: 8px;
+  margin-bottom: 15px;
+}
+
+.page-header h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #3b6db3;
+}
+
+.create-btn {
+  display: flex;
+  align-items: center;
+  gap: 5px;             /* space between icon and text */
+  background: #3b6db3;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.create-btn img.btn-icon {
+  width: 16px;
+  height: 16px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .sidebar {
+    width: 200px;
+  }
+}
+
+@media (max-width: 700px) {
+  .sidebar {
+    display: none;
+  }
+}

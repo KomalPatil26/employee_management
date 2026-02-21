@@ -1,0 +1,231 @@
+
+.emp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.emp-header h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #111;
+}
+
+.emp-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid #2f6fb5;
+  border-radius: 20px;
+  padding: 4px 12px;
+  height: 32px;
+  background: #fff;
+}
+
+.search-box img {
+  width: 14px;
+  opacity: 0.8;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  font-size: 13px;
+  width: 140px;
+}
+
+.create-btn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: #3f6fb6;
+  color: #fff;
+  border: none;
+  padding: 6px 14px;
+  font-size: 13px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.create-btn img {
+  width: 12px;
+}
+
+.empty-state {
+  border: 1px dashed #e2e7f0;
+  height: 360px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #7b8794;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.empty-state img {
+  width: 60px;
+  opacity: 0.7;
+}
+
+.empty-state p {
+  font-size: 13px;
+}
+
+.search-bar {
+  margin-bottom: 15px;
+}
+
+.search-bar input {
+  width: 260px;
+  padding: 6px 12px;
+  border: 1px solid #3b6db3;
+  border-radius: 20px;
+}
+
+
+
+.emp-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  font-size: 14px;
+}
+
+
+.emp-table {
+  width: 100%;
+  border-collapse: collapse; 
+  font-size: 14px;
+  background: #fff;
+}
+
+.emp-table th {
+  text-align: left;
+  padding: 10px;
+  background: #3b6db3;
+  color: white;
+  font-weight: 500;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.emp-table td {
+  padding: 10px 8px;
+  border-bottom: 1px solid #eee;
+  font-size: 13px;
+  line-height: 1;
+  height: auto;
+}
+
+.emp-table tr {
+  vertical-align: middle;
+}
+
+.emp-photo {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+  margin: auto;
+}
+
+.emp-table th:nth-child(8),
+.emp-table td:nth-child(8) {
+  width: 80px;
+  text-align: center;
+}
+
+.delete-btn {
+  background: #e74c3c;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #c0392b;
+}
+
+.employee-page {
+  padding: 10px;
+  overflow-x: auto; 
+}
+
+
+.emp-table td[colspan="9"] {
+  font-style: italic;
+  color: #7b8794;
+}
+
+.emp-table th:nth-child(8),
+.emp-table td:nth-child(8) {
+  width: 80px;
+  text-align: center;
+}
+
+
+.emp-form {
+  background: white;
+  padding: 20px;
+  border: 1px solid #ddd;
+  max-width: 700px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  row-gap: 10px;
+  column-gap: 15px;
+  align-items: center;
+}
+
+.form-grid label {
+  font-size: 13px;
+  color: #333;
+}
+
+.form-grid input,
+.form-grid select {
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  width: 100%;
+}
+
+.form-actions {
+  margin-top: 15px;
+}
+
+.save-btn {
+  background: #3b6db3;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  cursor: pointer;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  margin-top: 2px;
+}
+.employee-page, 
+.employee-page .table-container {
+  margin: 0;
+  padding: 0;
+}
+
+/* Ensure table rows only wrap content */
+.emp-table tr {
+  vertical-align: middle;
+}
+
